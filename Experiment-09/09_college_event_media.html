@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Academic Portal</title>
+</head>
+<body bgcolor="#f4f6f9">
+
+    <!-- Header Section -->
+    <center>
+        <h1>CAMPUS STUDENT PORTAL</h1>
+        <p><b>Centralized Academic & Support Services</b></p>
+        <hr size="2" color="black" width="85%">
+    </center>
+
+    <!-- Navigation Menu Bar -->
+    <center>
+        <table border="1" cellpadding="8" cellspacing="0" width="85%" bgcolor="#ffffff">
+            <tr align="center">
+                <td><a href="#dashboard">Dashboard</a></td>
+                <td><a href="#academics">Academics</a></td>
+                <td><a href="#services">Student Services</a></td>
+                <td><a href="#feedback">Feedback Form</a></td>
+            </tr>
+        </table>
+    </center>
+
+    <br>
+
+    <!-- Section 1: Student Dashboard -->
+    <h2 id="dashboard">1. Student Profile & Dashboard</h2>
+    <table border="1" cellpadding="6" cellspacing="0" width="85%" bgcolor="#ffffff">
+        <tr>
+            <td><b>Student Name:</b></td>
+            <td>Nikhil</td>
+            <td><b>Roll Number:</b></td>
+            <td>2026CSE0101</td>
+        </tr>
+        <tr>
+            <td><b>Department:</b></td>
+            <td>Computer Science & Engineering</td>
+            <td><b>Current Semester:</b></td>
+            <td>1st Semester</td>
+        </tr>
+    </table>
+
+    <hr>
+<!-- Section 2: Academic Notices & Attendance -->
+    <h2 id="academics">2. Academic Overview</h2>
+    <h3>Current Attendance Status:</h3>
+    <ul>
+        <li>Programming Fundamentals (C): <b>88%</b></li>
+        <li>Web Technologies (HTML5): <b>92%</b></li>
+        <li>Applied Mathematics: <b>85%</b></li>
+    </ul>
+
+    <h3>Important Circulars:</h3>
+    <ol>
+        <li>Mid-Semester practical lab examinations begin next month.</li>
+        <li>Submit all assignment files to the department coordinator.</li>
+    </ol>
+
+    <hr>
+
+    <!-- Section 3: Student Quick Services -->
+    <h2 id="services">3. Quick Services & Requests</h2>
+    <p>Select a portal action:</p>
+    <table border="0" cellpadding="4">
+        <tr>
+            <td><button type="button">Download ID Card</button></td>
+            <td><button type="button">View Exam Hall Ticket</button></td>
+            <td><button type="button">Hostel & Fee Receipt</button></td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Section 4: Feedback & Grievance Form -->
+    <h2 id="feedback">4. Student Feedback & Query Form</h2>
+    <p>Please share your academic feedback or lodge a campus service query:</p>
+
+    <form action="#" method="post">
+        <p>
+            Topic / Query Category:<br>
+            <select name="category" required>
+                <option value="">-- Choose Category --</option>
+                <option value="academic">Academic & Syllabus</option>
+                <option value="lab">Computer Lab & Facility</option>
+                <option value="library">Library & Digital Resources</option>
+                <option value="other">Other Campus Services</option>
+            </select>
+        </p>
+
+        <p>
+            Your Feedback / Description:<br>
+            <textarea name="comments" rows="3" cols="40" required></textarea>
+        </p>
+
+        <p>
+            Rate Portal Usability:<br>
+            <input type="radio" name="rating" value="excellent" checked> Excellent
+            <input type="radio" name="rating" value="good"> Good
+            <input type="radio" name="rating" value="average"> Needs Improvement
+        </p>
+
+        <p>
+            <input type="submit" value="Submit Feedback">
+            &nbsp;&nbsp;
+            <input type="reset" value="Reset Fields">
+        </p>
+    </form>
+
+    <!-- UI/UX Feedback Confirmation Message -->
+    <table border="1" cellpadding="8" cellspacing="0" width="85%" bgcolor="#e6ffe6">
+        <tr>
+            <td>
+                <b>Feedback Status Notice:</b>
+                Your feedback helps us improve portal navigation and services.
+                Submissions are reviewed within 24 hours.
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Footer -->
+    <center>
+        <p>&copy; 2026 Student Portal Administration Cell. All Rights Reserved.</p>
+    </center>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+# Experiment 3
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Build a department webpage using tags such as <header> <nav> <section> <article> <aside> and <footer>.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox  
+
+### 1. SEMANTIC HTML5 ELEMENTS
+
+tags are HTML elements that carry meaning. Semantic tags clearly indicate to the browser, developer and assistive tools what type of content is contained inside them unlike containers.  
+
+### 2. KEY SEMANTIC TAGS USED
+
+- `<header>`:  
+Defines introductory content or a set of aids for the webpage or a specific section. Typically contains the site title, logo or department heading.  
+- `<nav>`:  
+Defines a block of navigation links. It is used to help users jump between pages or sections within the same page.  
+- `<section>`:  
+Represents a thematic grouping of related content. Each section typically includes its heading (e.g. About Us, Academic Programs).  
+- `<article>`:  
+Represents a self-contained composition in a document that can independently make sense on its own, such as news releases, notices or blog entries.  
+- <:  
+Represents content that is tangentially related to the content around it. Commonly used for sidebars, quick notes, office timings or related links.  
+- `<footer>`:  
+Defines the section for the webpage. Usually includes author details, copyright notices and official contact information.  
+
+### 3. BENEFITS OF SEMANTIC TAGS
+
+- Code Consistency: Makes source code easier to organize, read and maintain.  
+- Web Accessibility: Helps screen readers navigate page sections for users, with disabilities.  
+- Search Engine Optimization (SEO): Helps search engine crawlers understand site hierarchy.  
+
+## Procedure
+
+1. I created an HTML source file named "department.html" using a text editor.  
+2. I structured the layout using tags: `<header>` `<nav>` `<section>` `<article>` `<aside>` and `<footer>` without CSS or scripting.  
+3. I added details including navigation links, degree programs, announcements and office hours.  
+4. I saved the file. Opened "department.html" in Google Chrome to inspect the output layout.  
+
+## Result / Conclusion
+
+I designed a standard department webpage using semantic HTML5 elements such as `<header>` `<nav>` `<section>` `<article>` `<aside>` and `<footer>`. I verified the source code and the visual presentation, in the web  
+ browser.  

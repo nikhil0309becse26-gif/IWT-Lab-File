@@ -1,0 +1,51 @@
+# Experiment 11
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+### 1. THEORY & CSS STYLING CONCEPTS
+
+Cascading Style Sheets (CSS) controls the layout, colors, and text presentation  
+of HTML documents. Priority follows the cascade order: Inline > Internal > External.  
+- Inline CSS: Applied directly inside an HTML tag using the style attribute.  
+- Internal CSS: Written inside a `<style>` tag in the `<head>` section for one page.  
+- External CSS: Saved in a separate style.css file and linked with `<link>`.  
+- Selectors: Universal (*), Element (h1, p), Class (.box), ID (#top-banner),  
+  and Group (h1, h2) selectors target specific HTML elements.  
+- Named Colors: Standard color keywords such as navy, blue, red, green, yellow,  
+  white, black, lightgray, and darkslategray are written directly by name.  
+- CSS Units: Absolute units (px) set fixed borders, while relative units  
+  (100vh, rem, em, %) scale the webpage to fill one full page with no empty space.  
+- Typography & Text Styling: Properties like font-family, font-size, font-weight,  
+  line-height, text-transform, letter-spacing, and text-align control text display.  
+
+## Output Description & Verification
+
+1. Inline, Internal & External CSS: External style.css builds the 100vh grid  
+   layout, internal CSS styles #top-banner and .tag-label, and inline CSS  
+   highlights the yellow status badge and red notice text.  
+2. Selectors & Named Colors: Universal (*), element (h1, h2, p), class (.box),  
+   ID (#top-banner), and group (h1, h2) selectors use direct color names such as  
+   navy, blue, red, green, yellow, darkgreen, crimson, white, and black.  
+3. Units & Full-Page Fit: Relative units (100vh, rem, %) and fixed px borders  
+   fill one complete page cleanly without any empty space.  
+4. Typography & Text Styling: Clean Arial font stack, uppercase headings,  
+   letter-spacing, italic underlined note, and right-aligned text render properly.  
+
+## Result
+
+The Sports Meet webpage was successfully created and styled using inline,  
+internal, and external CSS with direct named colors, selectors, units, and  
+typography on a single full-viewport page without empty space.  
+a

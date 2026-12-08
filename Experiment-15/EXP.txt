@@ -1,0 +1,49 @@
+# Experiment 15
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+### 1. THEORY & RESPONSIVE WEB DESIGN CONCEPTS
+
+Responsive Web Design (RWD) adapts a news portal's layout across mobile phones,  
+tablets, and desktops using fluid units and conditional CSS rules:  
+- Viewport Meta Tag: `<meta name="viewport" content="width=device-width, initial-scale=1.0">`  
+  sets the layout width equal to the device screen width.  
+- Viewport Units (vh, vw): 100vh and 100vw size the main portal shell to the exact  
+  height and width of the browser viewport without leaving empty gaps.  
+- Relative Units (rem, em, %): rem scales typography relative to the root `<html>`  
+  font size, em scales padding relative to parent text, and % creates proportional  
+  main-article (68%) and sidebar (32%) columns.  
+- Breakpoints & Media Queries (@media):  
+  - Desktop (Above 992px): Asymmetric 2-column newspaper layout (Main Feed + Sidebar).  
+  - Tablet (max-width: 992px): Main feed stacks above a 2-column horizontal sidebar.  
+  - Mobile (max-width: 600px): Single-column vertical feed with stacked navigation.  
+
+## Output Description & Verification
+
+1. Authentic Newspaper Layout: Designed with a classic masthead, horizontal  
+   category navigation bar, asymmetric main editorial column (68% width), and  
+   live bulletin sidebar (32% width).  
+2. Viewport & Relative Units: Uses 100vh, 100vw, rem, em, and % so typography and  
+   containers scale smoothly across devices.  
+3. Breakpoints & Media Queries: Resizing the browser below 992px (tablet) and  
+   600px (mobile) reorganizes the editorial columns and navigation links cleanly.  
+4. Full-Page Single Output: Fills one complete viewport on screen and one full A4  
+   portrait page when printed without empty spaces.  
+
+## Result
+
+The responsive news portal webpage was successfully developed using viewport units,  
+relative units, breakpoints, and media queries, adapting seamlessly across desktop,  
+tablet, and mobile screens on a single full-viewport page.  

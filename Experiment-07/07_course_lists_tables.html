@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment No. 7 - Validated Student Registration Form</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <table width="100%" border="1" cellpadding="5" cellspacing="0">
+
+            <!-- HEADER SECTION -->
+            <tr>
+                <td colspan="4" align="center">
+                    <h3>CHITKARA UNIVERSITY, PUNJAB &mdash; VALIDATED STUDENT REGISTRATION PORTAL</h3>
+                    <b>Academic Session: 2026&ndash;2027</b> |
+                    <i>Department of Computer Science &amp; Engineering</i> |
+                    <u>HTML5 Native Form Validation</u>
+                </td>
+            </tr>
+            <!-- SECTION 1: PERSONAL & ACCOUNT DETAILS (required, pattern, minlength, maxlength, email, tel) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>1. Student Personal &amp; Account Details (<code>required</code>, <code>pattern</code>, <code>minlength</code>, <code>maxlength</code>, <code>email</code>):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td width="21%"><b>Full Name (*):</b></td>
+                <td width="29%">
+                    <input type="text" name="fullname" size="26" required minlength="3" maxlength="40" pattern="[A-Za-z\s]+" title="Enter 3 to 40 alphabetic characters only" placeholder="Letters only (3-40 chars)">
+                </td>
+                <td width="21%"><b>University Roll No. (*):</b></td>
+                <td width="29%">
+                    <input type="text" name="rollno" size="24" required minlength="10" maxlength="10" pattern="[0-9]{10}" title="Enter exact 10-digit University Roll Number" placeholder="10-digit Roll No.">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Father's Name (*):</b></td>
+                <td>
+                    <input type="text" name="fathername" size="26" required minlength="3" maxlength="40" pattern="[A-Za-z\s]+" title="Alphabets and spaces only" placeholder="Enter father's name">
+                </td>
+                <td><b>Mother's Name (*):</b></td>
+                <td>
+                    <input type="text" name="mothername" size="26" required minlength="3" maxlength="40" pattern="[A-Za-z\s]+" title="Alphabets and spaces only" placeholder="Enter mother's name">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Official Email (*):</b></td>
+                <td>
+                    <input type="email" name="email" size="26" required placeholder="name@chitkara.edu.in" title="Enter a valid email address">
+                </td>
+                <td><b>Mobile Number (*):</b></td>
+                <td>
+                    <input type="tel" name="mobile" size="24" required minlength="10" maxlength="10" pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number starting with 6-9" placeholder="10-digit mobile number">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Create Password (*):</b></td>
+                <td>
+                    <input type="password" name="password" size="26" required minlength="8" maxlength="16" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,16}" title="8-16 characters with at least 1 uppercase, 1 lowercase, and 1 digit" placeholder="8-16 chars (Aa1...)">
+                </td>
+                <td><b>Confirm Password (*):</b></td>
+                <td>
+                    <input type="password" name="confirmpassword" size="26" required minlength="8" maxlength="16" placeholder="Re-enter password">
+                </td>
+            </tr>
+
+            <!-- SECTION 2: NUMERIC & DATE VALIDATIONS (type="number", min, max, step, type="date") -->
+            <tr>
+                <td colspan="4">
+                    <b><u>2. Academic Scores, Age &amp; Date Validation (<code>number</code>, <code>min</code>, <code>max</code>, <code>step</code>, <code>date</code>):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Date of Birth (*):</b></td>
+                <td>
+                    <input type="date" name="dob" required min="2002-01-01" max="2009-12-31" title="Birth date must be between 2002 and 2009">
+                </td>
+                <td><b>Student Age (Years) (*):</b></td>
+                <td>
+                    <input type="number" name="age" required min="17" max="25" placeholder="17 to 25" title="Age must be between 17 and 25">
+                </td>
+            </tr>
+            <tr>
+                <td><b>10<sup>th</sup> Percentage (*):</b></td>
+                <td>
+                    <input type="number" name="marks10" required min="40" max="100" step="0.1" placeholder="e.g., 78.2" title="Enter percentage between 40.0 and 100.0">
+                </td>
+                <td><b>12<sup>th</sup> Percentage (*):</b></td>
+                <td>
+                    <input type="number" name="marks12" required min="45" max="100" step="0.1" placeholder="e.g., 76.4" title="Enter percentage between 45.0 and 100.0">
+                </td>
+            </tr>
+            <tr>
+                <td><b>JEE Main Percentile:</b></td>
+                <td>
+                    <input type="number" name="jee" min="0" max="100" step="0.01" placeholder="0.00 to 100.00" title="Enter percentile between 0 and 100">
+                </td>
+                <td><b>PIN Code (*):</b></td>
+                <td>
+                    <input type="text" name="pincode" size="24" required minlength="6" maxlength="6" pattern="[1-9][0-9]{5}" title="Enter valid 6-digit Indian PIN code" placeholder="e.g., 125055">
+                </td>
+            </tr>
+
+            <!-- SECTION 3: GENDER, PROGRAM & PORTFOLIO URL (radio, select required, url) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>3. Demographic, Program &amp; Portfolio Verification (<code>radio</code>, <code>select</code>, <code>url</code>):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Gender (*):</b></td>
+                <td>
+                    <input type="radio" name="gender" value="male" required checked> Male &nbsp;
+                    <input type="radio" name="gender" value="female"> Female &nbsp;
+                    <input type="radio" name="gender" value="other"> Other
+                </td>
+                <td><b>Accommodation (*):</b></td>
+                <td>
+                    <input type="radio" name="mode" value="hosteller" required checked> Hosteller &nbsp;
+                    <input type="radio" name="mode" value="dayscholar"> Day Scholar
+                </td>
+            </tr>
+            <tr>
+                <td><b>Engineering Branch (*):</b></td>
+                <td>
+                    <select name="program" required>
+                        <option value="">-- Select Branch --</option>
+                        <option value="cse_core" selected>B.E. CSE (Core)</option>
+                        <option value="cse_ai">B.E. CSE (AI &amp; ML)</option>
+                        <option value="cse_cyber">B.E. CSE (Cyber Security)</option>
+                        <option value="ece">B.E. ECE</option>
+                    </select>
+                </td>
+                <td><b>GitHub / Portfolio URL:</b></td>
+                <td>
+                    <input type="url" name="portfolio" size="24" placeholder="https://github.com/username" title="Enter full URL starting with http:// or https://">
+                </td>
+            </tr>
+
+            <!-- SECTION 4: SKILLS & ADDRESS (checkbox, textarea minlength/maxlength) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>4. Technical Skills &amp; Verified Address (<code>checkbox</code>, <code>textarea</code> Validation):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Core Lab Skills:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="skills" value="html5" checked> HTML5 Validation &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="c_prog" checked> C Programming &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="cpp"> C++ &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="linux"> Ubuntu Linux
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Permanent Address (*):</b></td>
+                <td>
+                    <textarea name="address" rows="3" cols="28" required minlength="15" maxlength="150" placeholder="Enter complete address (min 15 chars)"></textarea>
+                </td>
+                <td valign="top"><b>Career Objective (*):</b></td>
+                <td>
+                    <textarea name="remarks" rows="3" cols="28" required minlength="10" maxlength="120" placeholder="Enter career objective (10-120 chars)"></textarea>
+                </td>
+            </tr>
+
+            <!-- SECTION 5: MANDATORY DECLARATION & SUBMIT BUTTONS -->
+            <tr>
+                <td colspan="4">
+                    <input type="checkbox" name="declare" value="yes" required>
+                    <b>Mandatory Declaration (*):</b> I confirm that all entered details comply with the HTML5 validation constraints above.
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4" align="center">
+                    <input type="submit" value="Validate & Submit Form"> &nbsp;&nbsp;&nbsp;
+                    <input type="reset" value="Reset Form">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+</html>

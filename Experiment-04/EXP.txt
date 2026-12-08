@@ -1,0 +1,62 @@
+# Experiment 4
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a course information webpage using ordered and lists nested lists, tables, hyperlinks and navigation links.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox  
+
+### 1. HTML LISTS
+
+Lists help to bring a group of related items on web pages.  
+- Unordered List (`<ul>`):  
+Shows items with default bullet points. The order is not important. Each item is enclosed inside `<li>` tags.  
+- Ordered List (`<ol>`):  
+Shows items in an order like numbers or letters. The order is important. Each item is enclosed inside `<li>` tags.  
+- Nested List:  
+A list that's completely inside another list item. For example an `<ol>` inside a `<ul>`. A `<ul>` inside an `<ol>`. It helps to show sub-topics and categories.  
+
+### 2. HTML TABLES
+
+Tables help to arrange information in a grid with rows and columns.  
+- `<table>`: Creates the table.  
+- `<tr>` (Table Row): Creates each row.  
+- `<th>` (Table Header): Creates header cells. These are. Bold by default.  
+- `<td>` (Table Data): Creates content cells in a row.  
+- border attribute: Adds borders around table cells in basic HTML.  
+
+### 3. HYPERLINKS & NAVIGATION LINKS
+
+- Anchor Tag (`<a>`):  
+Used to make links that can be clicked. The 'href' attribute is used to specify the link destination.  
+- External Links:  
+Take the user to websites. For example reference. Documentation.  
+- Internal Navigation Links:  
+Use anchor IDs, like href="#syllabus" to jump to sections on the same page.  
+
+## Procedure
+
+`</body>`  
+`</html>`  
+
+## Procedure
+
+1. I made an HTML file called "course.html" using a text editor.  
+2. I created navigation links with anchor tags like `<a href="#id">` to jump to different sections of the page.  
+3. I added a list (`<ul>`) to show course objectives and an ordered list (`<ol>`) for the course modules.  
+4. I built a list by putting sub-topic bullet points inside each module item.  
+5. I made an evaluation table using `<table>` `<tr>` `<th>` and `<td>` elements. Added a border to make it visible.  
+6. I included hyperlinks that point to useful web development references.  
+7. I opened "course.html" in Google Chrome to check everything. I made sure the lists were properly nested and the table layout looked correct.  
+
+## Result / Conclusion
+
+The course information webpage was successfully built using HTML. I used ordered lists, unordered lists, nested lists, tables and both internal and external hyperlinks. The layout and navigation worked as expected. I tested the page, in Google Chrome. Confirmed that everything displayed correctly.  

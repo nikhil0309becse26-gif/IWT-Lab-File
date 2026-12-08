@@ -1,0 +1,44 @@
+# Experiment 8
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+### 1. THEORY & SEO PRACTICES
+
+Search Engine Optimization (SEO) helps search engines find and index web pages.  
+Key elements for structure and search ranking include:  
+- `<title>`: Descriptive title displayed on browser tabs and search engine results.  
+- `<link rel="icon">`: Displays a custom favicon icon next to the page title.  
+- `<meta>` Tags: Provide metadata like charset, keywords, description, author,  
+  and viewport for responsiveness.  
+- Semantic HTML5 Tags: Meaningful structure elements (`<header>`, `<nav>`, `<main>`,  
+  `<section>`, `<article>`, `<aside>`, `<footer>`) that improve accessibility and SEO.  
+- Headings (`<h1>` to `<h3>`): Organize content hierarchically for search crawlers.  
+
+## Output Description & Verification
+
+1. Meta Tags & Favicon: Displays the favicon icon beside the custom page title in  
+   the browser tab. Meta tags embed hidden SEO information directly in the head.  
+2. Semantic Structure: Elements (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`,  
+   `<aside>`, `<footer>`) organize the document structure without adding clutter.  
+3. SEO Headings: Proper heading hierarchy (`<h1>`, `<h2>`, `<h3>`) allows search bots to  
+   read and index the course information systematically.  
+4. Navigation & Form: Anchor tags jump seamlessly between sections, and a simple  
+   enquiry form captures prospective student details.  
+
+## Result
+
+The online college course webpage was successfully designed and tested using  
+appropriate meta tags, favicon, semantic elements, and basic SEO practices.  
+The webpage layout and title bar elements rendered correctly in the web browser.  

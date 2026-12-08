@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Information Portal</title>
+</head>
+<body bgcolor="#f9f9f9">
+
+    <!-- Keyboard Navigation Skip Link -->
+    <a href="#main-content">Skip to Main Content</a>
+    <hr>
+
+    <!-- Semantic Accessible Header -->
+    <header>
+        <center>
+            <h1>CAMPUS ACCESSIBLE STUDENT PORTAL</h1>
+            <p><b>Inclusive Online Portal for All Students</b></p>
+        </center>
+    </header>
+
+    <!-- Semantic Keyboard-Friendly Navigation -->
+    <nav aria-label="Main Navigation">
+        <center>
+            <p>
+                <a href="#about">About College</a> |
+                <a href="#gallery">Campus Facilities</a> |
+                <a href="#services">Student Support</a> |
+                <a href="#register">Accessible Registration</a>
+            </p>
+        </center>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content Area with Landmark -->
+    <main id="main-content">
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>1. About the Campus</h2>
+            <article>
+                <p>
+                    Our campus is committed to providing an accessible and barrier-free
+                    learning environment. All academic blocks, lecture halls, and digital
+                    portals are built following accessibility guidelines.
+                </p>
+            </article>
+        </section>
+
+        <hr>
+<!-- Section: Accessible Campus Gallery -->
+        <section id="gallery">
+            <h2>2. Campus Facilities & Landmarks</h2>
+            <figure>
+                <img src="library.jpg" alt="Central library reading room with wheelchair accessible ramps and wide corridors" width="300" height="180">
+                <figcaption>Figure 1: Wheelchair-accessible Central Campus Library.</figcaption>
+            </figure>
+            <br>
+            <figure>
+                <img src="computer_lab.jpg" alt="Computer laboratory equipped with screen-reader software and large-display monitors" width="300" height="180">
+                <figcaption>Figure 2: Assistive Computer Laboratory.</figcaption>
+            </figure>
+        </section>
+
+        <hr>
+
+        <!-- Section: Accessible Form -->
+        <section id="register">
+            <h2>3. Student Support & Resource Registration</h2>
+            <p>Please complete the form below using the Tab key to navigate fields:</p>
+
+            <form action="#" method="post">
+
+                <!-- Personal Information Group -->
+                <fieldset>
+                    <legend><b>Personal Information</b></legend>
+                    <br>
+
+                    <label for="fullname">Full Student Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" required aria-required="true"><br><br>
+
+                    <label for="studentid">Student ID / Roll Number:</label><br>
+                    <input type="text" id="studentid" name="studentid" required aria-required="true"><br><br>
+
+                    <label for="email">Campus Email ID:</label><br>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </fieldset>
+                <br>
+
+                <!-- Assistive Support Preferences Group -->
+                <fieldset>
+                    <legend><b>Support & Accommodations Needed</b></legend>
+                    <br>
+
+                    <input type="checkbox" id="assist1" name="support" value="screenreader">
+                    <label for="assist1">Screen Reader Accessible Material</label><br>
+
+                    <input type="checkbox" id="assist2" name="support" value="braille">
+                    <label for="assist2">Braille / Large Print Course Books</label><br>
+
+                    <input type="checkbox" id="assist3" name="support" value="mobility">
+                    <label for="assist3">Ground Floor Lab & Classroom Access</label>
+                </fieldset>
+                <br>
+
+                <!-- Feedback / Remarks -->
+                <label for="additional_notes">Additional Requirements or Comments:</label><br>
+                <textarea id="additional_notes" name="additional_notes" rows="3" cols="35"></textarea><br><br>
+
+                <!-- Form Action Buttons -->
+                <input type="submit" value="Submit Registration">
+                &nbsp;&nbsp;
+                <input type="reset" value="Reset Form">
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Semantic Accessible Footer -->
+    <footer>
+        <center>
+            <p>Accessibility Cell | Department of Student Welfare</p>
+            <p>&copy; 2026 Campus Portal. Conforms to basic accessibility practices.</p>
+        </center>
+    </footer>
+
+</body>
+</html>

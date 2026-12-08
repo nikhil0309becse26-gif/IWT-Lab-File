@@ -1,0 +1,51 @@
+# Experiment 5
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+### 1. HTML5 MULTIMEDIA ELEMENTS & THEORY
+
+HTML5 provides native support for multimedia elements directly in the browser  
+No third party plugins required.  
+
+1. `<img>` Element:  
+   Embeds visual graphics, photos or banners.  
+   - src: path to the image file  
+   - alt: Alternate text to be displayed if the image fails to load.  
+   - width / height: Sets the dimensions in pixels.  
+
+2. `<audio>` Element:  
+   Embeds sound files, background music or announcements.  
+   - controls: Shows basic audio controls, including play, pause, and volume.  
+   - `<source>`: multiple media sources and formats (e.g. .mp3, .ogg)  
+
+3. `<video>` Element:  
+   Plays video clips, trailers and event recordings.  
+   - Controls: Play, pause, seek, fullscreen.  
+   - poster: Specifies an image thumbnail that is displayed prior to the video playing.  
+   - width / height: Sets the display player size.  
+
+## Output Description
+
+1. Webpage displays the title, description, and list of college events.  
+2. The `<img>` tag displays the fest poster.  
+3. The `<audio>` tag shows standard playback controls (play, pause, volume).  
+4. The `<video>` tag shows a video player with controls.  
+5. A simple input form allows students to fill in their details.  
+
+## Result
+
+A college event webpage incorporating images, audio, and video elements was  
+successfully created and verified using sim  
+ple HTML5 elements  

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment No. 6 - Online Student Registration Form</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+
+            <!-- HEADER SECTION -->
+            <tr>
+                <td colspan="4" align="center">
+                    <h3>CHITKARA UNIVERSITY, PUNJAB &mdash; ONLINE STUDENT REGISTRATION PORTAL</h3>
+                    <b>Academic Session: 2026&ndash;2027</b> |
+                    <i>Department of Computer Science &amp; Engineering</i> |
+                    <u>Admission &amp; Enrollment Form</u>
+                </td>
+            </tr>
+
+            <!-- SECTION 1: PERSONAL & ACCOUNT DETAILS (Text & Password Fields) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>1. Student Personal &amp; Portal Account Details (Text &amp; Password Fields):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td width="20%"><b>Full Name:</b></td>
+                <td width="30%"><input type="text" name="fullname" size="28" placeholder="Enter your full name"></td>
+                <td width="20%"><b>University Roll No.:</b></td>
+                <td width="30%"><input type="text" name="rollno" size="25" placeholder="e.g., 2610990123"></td>
+            </tr>
+            <tr>
+                <td><b>Father's Name:</b></td>
+                <td><input type="text" name="fathername" size="28" placeholder="Enter father's full name"></td>
+                <td><b>Mother's Name:</b></td>
+                <td><input type="text" name="mothername" size="28" placeholder="Enter mother's full name"></td>
+            </tr>
+            <tr>
+                <td><b>Email Address:</b></td>
+                <td><input type="text" name="email" size="28" placeholder="student@chitkara.edu.in"></td>
+                <td><b>Mobile Number:</b></td>
+                <td><input type="text" name="mobile" size="25" placeholder="+91 98765-43210"></td>
+            </tr>
+            <tr>
+                <td><b>Create Password:</b></td>
+                <td><input type="password" name="password" size="28" placeholder="Enter portal password"></td>
+                <td><b>Confirm Password:</b></td>
+                <td><input type="password" name="confirmpassword" size="28" placeholder="Re-enter password"></td>
+            </tr>
+
+            <!-- SECTION 2: GENDER, CATEGORY & HOSTEL STATUS (Radio Buttons) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>2. Demographic &amp; Accommodation Selection (Radio Buttons):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Gender:</b></td>
+                <td>
+                    <input type="radio" name="gender" value="male" checked> Male &nbsp;
+                    <input type="radio" name="gender" value="female"> Female &nbsp;
+                    <input type="radio" name="gender" value="other"> Other
+                </td>
+                <td><b>Student Type:</b></td>
+                <td>
+                    <input type="radio" name="mode" value="hosteller" checked> Campus Hosteller &nbsp;
+                    <input type="radio" name="mode" value="dayscholar"> Day Scholar
+                </td>
+            </tr>
+            <tr>
+                <td><b>Admission Category:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="category" value="general" checked> General &nbsp;&nbsp;
+                    <input type="radio" name="category" value="obc"> OBC &nbsp;&nbsp;
+                    <input type="radio" name="category" value="sc"> SC &nbsp;&nbsp;
+                    <input type="radio" name="category" value="st"> ST &nbsp;&nbsp;
+                    <input type="radio" name="category" value="ews"> EWS
+                </td>
+            </tr>
+
+            <!-- SECTION 3: ACADEMIC PROGRAM & SEMESTER (Dropdown Lists) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>3. Academic Program &amp; Qualification Details (Dropdown Lists):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Degree Program:</b></td>
+                <td>
+                    <select name="program">
+                        <option value="">-- Select Engineering Program --</option>
+                        <option value="cse_core" selected>B.E. Computer Science &amp; Engineering (Core)</option>
+                        <option value="cse_ai">B.E. CSE (Artificial Intelligence &amp; ML)</option>
+                        <option value="cse_cyber">B.E. CSE (Cyber Security)</option>
+                        <option value="ece">B.E. Electronics &amp; Communication Engineering</option>
+                    </select>
+                </td>
+                <td><b>Current Semester:</b></td>
+                <td>
+                    <select name="semester">
+                        <option value="sem1" selected>1st Semester (Batch 2026)</option>
+                        <option value="sem2">2nd Semester</option>
+                        <option value="sem3">3rd Semester</option>
+                        <option value="sem4">4th Semester</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>10<sup>th</sup> Board &amp; Marks:</b></td>
+                <td><input type="text" name="marks10" size="28" placeholder="e.g., CBSE - 78.2%"></td>
+                <td><b>12<sup>th</sup> Board &amp; Marks:</b></td>
+                <td><input type="text" name="marks12" size="28" placeholder="e.g., CBSE - 76.4%"></td>
+            </tr>
+            <tr>
+                <td><b>Domicile State:</b></td>
+                <td>
+                    <select name="state">
+                        <option value="haryana" selected>Haryana</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="himachal">Himachal Pradesh</option>
+                        <option value="chandigarh">Chandigarh (UT)</option>
+                        <option value="delhi">Delhi NCR</option>
+                        <option value="other">Other State</option>
+                    </select>
+                </td>
+                <td><b>Hostel Block / City:</b></td>
+                <td><input type="text" name="hostel" size="28" placeholder="e.g., MBH Hostel / Sirsa"></td>
+            </tr>
+
+            <!-- SECTION 4: TECHNICAL SKILLS & ELECTIVES (Checkboxes) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>4. Technical Skills &amp; Lab Track Preferences (Checkboxes):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Programming Skills:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="skills" value="html5" checked> HTML5 &amp; Web Design &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="c_prog" checked> C Programming &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="cpp"> C++ &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="python"> Python &nbsp;&nbsp;
+                    <input type="checkbox" name="skills" value="linux"> Ubuntu Linux
+                </td>
+            </tr>
+            <tr>
+                <td><b>Campus Activities:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="club" value="acm"> ACM Student Chapter &nbsp;&nbsp;
+                    <input type="checkbox" name="club" value="ieee"> IEEE Society &nbsp;&nbsp;
+                    <input type="checkbox" name="club" value="hackathon"> Coding &amp; Hackathon Club &nbsp;&nbsp;
+                    <input type="checkbox" name="club" value="sports"> University Sports
+                </td>
+            </tr>
+
+            <!-- SECTION 5: PERMANENT ADDRESS & REMARKS (Text Areas) -->
+            <tr>
+                <td colspan="4">
+                    <b><u>5. Correspondence Address &amp; Additional Remarks (Text Areas):</u></b>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Permanent Address:</b></td>
+                <td>
+                    <textarea name="address" rows="4" cols="30" placeholder="House No., Street, City, State, PIN Code"></textarea>
+                </td>
+                <td valign="top"><b>Career Objective / Remarks:</b></td>
+                <td>
+                    <textarea name="remarks" rows="4" cols="30" placeholder="Enter your academic goals or special notes"></textarea>
+                </td>
+            </tr>
+
+            <!-- SECTION 6: DECLARATION & FORM ACTION BUTTONS -->
+            <tr>
+                <td colspan="4">
+                    <input type="checkbox" name="declare" value="yes" checked>
+                    <b>Declaration:</b> I hereby declare that all information entered in this student registration form is true and accurate.
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4" align="center">
+                    <input type="submit" value="Submit Registration Form"> &nbsp;&nbsp;&nbsp;
+                    <input type="reset" value="Reset All Fields"> &nbsp;&nbsp;&nbsp;
+                    <button type="button" onclick="window.print()">Print Form Preview</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

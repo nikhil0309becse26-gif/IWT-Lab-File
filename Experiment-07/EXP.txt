@@ -1,0 +1,41 @@
+# Experiment 7
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+HTML5 provides built-in client-side form validation without needing JavaScript.  
+When a user submits invalid data, the browser automatically blocks the submission  
+and displays an error message. Key validation attributes include:  
+- required: Ensures the field cannot be left blank.  
+- pattern: Validates input against a specific regular expression (e.g., regex).  
+- min / max: Restricts the lowest and highest numerical value or date.  
+- minlength / maxlength: Controls character length for text inputs.  
+- type="email": Checks for a valid email format automatically.  
+- type="number": Restricts input to numeric values only.  
+
+## Output Description & Validation Checks
+
+1. 'required' Check: Prevents blank submissions and prompts: "Please fill out this field".  
+2. 'minlength' & 'maxlength': Restricts password length and name character count.  
+3. 'pattern' (Regex): Enforces letters-only names and strictly 10-digit roll/phone numbers.  
+4. 'min' & 'max': Blocks ages outside the 17-25 range and invalid percentage scores.  
+5. 'type="email"' & 'type="url"': Validates formatting (checks for '@' and valid URLs).  
+
+## Result
+
+The student registration form was successfully enhanced by implementing native  
+HTML5 validation attributes. All constraints (required, pattern, min, max,  
+minlength, maxlength, email) were tested and verified in the web browser.  

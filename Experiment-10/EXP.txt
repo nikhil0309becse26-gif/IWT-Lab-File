@@ -1,0 +1,46 @@
+# Experiment 10
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+- Screen Reader (Optional testing): NVDA / Windows Narrator  
+
+### 1. THEORY & WEB ACCESSIBILITY (A11Y) CONCEPTS
+
+Web accessibility ensures that websites can be navigated and understood by  
+everyone, including users with visual, auditory, or motor impairments.  
+Key accessibility practices implemented using native HTML5 include:  
+- Semantic Tags: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>` provide  
+  built-in accessibility landmarks for screen readers.  
+- `<label for="id">`: Binds clear visual and audible descriptions to form controls.  
+- alt Attribute: Provides descriptive alternative text for non-text image elements.  
+- Keyboard Navigability: Hyperlinks and buttons naturally gain focus via the Tab key.  
+- `<fieldset>` & `<legend>`: Logically groups related form elements together.  
+
+## Output Description & Accessibility Verification
+
+1. Semantic Landmarks: The browser and screen readers easily navigate structural  
+   regions: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`.  
+2. Meaningful Labels: Every input control is explicitly connected to a `<label>` using  
+   matching 'id' and 'for' attributes for assistive speech software.  
+3. Descriptive Alt Text: All `<img>` tags include detailed alternative text, allowing  
+   visually impaired users to understand image contexts.  
+4. Keyboard Usability: All navigation links, form fields, and buttons can be cycled  
+   through sequentially using the 'Tab' key.  
+5. Form Grouping: `<fieldset>` and `<legend>` tags group related inputs logically.  
+
+## Result
+
+The college webpage was successfully enhanced with semantic HTML5 elements,  
+meaningful labels, descriptive image alt text, accessible form controls, and  
+keyboard-friendly navigation, ensuring accessibility for a wider range of users.  

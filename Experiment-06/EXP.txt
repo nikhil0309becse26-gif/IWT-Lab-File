@@ -1,0 +1,46 @@
+# Experiment 6
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create an HTML5 online student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+An HTML form is used to collect user inputs and send data to a server.  
+Key form controls include:  
+- `<form>`: Container for all input elements.  
+- `<input type="text">`: Single-line text input for names or roll numbers.  
+- `<input type="password">`: Masks characters for security.  
+- `<input type="radio">`: Allows selecting only one option from a group.  
+- `<input type="checkbox">`: Allows selecting multiple independent options.  
+- `<select>` & `<option>`: Creates a dropdown selection list.  
+- `<textarea>`: Multi-line text area for addresses or comments.  
+- `<input type="submit">` & `<input type="reset">`: Form action buttons.  
+
+## Output Description
+
+1. Title & Header: Displays the portal title and separator line cleanly centered.  
+2. Text & Password Fields: Takes student name, roll number, email, and securely masks  
+   the entered password with dots/asterisks.  
+3. Radio Buttons: Allows mutually exclusive single selection for gender.  
+4. Dropdown List (`<select>`): Gives a drop-down menu of available branches.  
+5. Checkboxes: Allows checking multiple extra-curricular activity preferences.  
+6. Text Area (`<textarea>`): Provides a large multi-line box for address input.  
+7. Action Buttons: 'Submit Form' sends the data and 'Reset Form' clears all fields.  
+
+## Result
+
+The student registration portal webpage was successfully designed and tested using  
+standard HTML5 form elements. All specified form controls (text, password, radio,  
+checkboxes, select dropdown, text area, and buttons) rendered and functioned  
+accurately in the browser.  

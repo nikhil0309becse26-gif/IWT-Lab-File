@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment No. 5 - College Event Webpage</title>
+</head>
+<body>
+
+    <table width="100%" border="1" cellpadding="4" cellspacing="0">
+
+        <!-- HEADER SECTION -->
+        <tr>
+            <td colspan="2" align="center">
+                <h3>TECHNOVANZA 2026 &mdash; ANNUAL NATIONAL TECH &amp; CULTURAL FEST</h3>
+                <b>Department of Computer Science &amp; Engineering</b> |
+                <i>Chitkara University, Punjab</i> |
+                <u>Date: 12&ndash;14 December 2026</u>
+            </td>
+        </tr>
+
+        <!-- NAVIGATION BAR -->
+        <tr>
+            <td colspan="2" align="center">
+                <b>EVENT NAVIGATION:</b> &nbsp;
+                <a href="#about">About Event</a> &nbsp;|&nbsp;
+                <a href="#gallery">Event Banner (&lt;img&gt;)</a> &nbsp;|&nbsp;
+                <a href="#media">Audio &amp; Video Teasers</a> &nbsp;|&nbsp;
+                <a href="#schedule">Event Schedule</a> &nbsp;|&nbsp;
+                <a href="#rules">Participation Rules</a>
+            </td>
+        </tr>
+
+        <!-- MAIN CONTENT: TWO BALANCED COLUMNS -->
+        <tr>
+            <!-- LEFT COLUMN: Event Overview, Image & Video -->
+            <td width="55%" valign="top">
+                <p id="about" align="justify">
+                    <b><u>1. Event Overview:</u></b>
+                    <b>Technovanza 2026</b> is the flagship three-day inter-university technical and cultural festival
+                    bringing together student innovators, coders, and performers for hackathons,
+                    robotics challenges, esports, and live musical evenings.
+                </p>
+
+                <hr>
+
+                <!-- HTML5 IMAGE ELEMENT & ATTRIBUTES -->
+                <p id="gallery"><b><u>2. Official Event Banner &amp; Venue Visual (&lt;img&gt;):</u></b></p>
+                <img src="../generatedphoto.jpg" alt="Technovanza 2026 Main Stage & Hackathon Arena" width="100%" height="95" border="1"><br>
+                <small><b>Image Attributes:</b> Uses <code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code>, and <code>border</code>.</small>
+
+                <hr>
+
+                <!-- HTML5 VIDEO ELEMENT & ATTRIBUTES -->
+                <p id="media"><b><u>3. Official Fest Promo Video (&lt;video&gt;):</u></b></p>
+                <video width="100%" height="115" controls poster="../generatedphoto.jpg" preload="metadata">
+                    <source src="../generated1.mp4" type="video/mp4">
+                    <source src="../technovanza_promo.webm" type="video/webm">
+                    Your browser does not support the HTML5 video tag.
+                </video><br>
+                <small><b>Video Attributes:</b> Uses <code>controls</code>, <code>poster</code>, <code>preload</code>, and <code>&lt;source&gt;</code> tags.</small>
+            </td>
+
+            <!-- RIGHT COLUMN: Audio Anthem, Rules & Multimedia Summary -->
+            <td width="45%" valign="top">
+                <p><b><u>4. Official Fest Theme Anthem (&lt;audio&gt;):</u></b></p>
+                <small>Listen to the Technovanza 2026 opening theme:</small><br>
+                <audio controls loop preload="auto">
+                    <source src="../dark.mp3" type="audio/mpeg">
+                    <source src="../fest_anthem.ogg" type="audio/ogg">
+                    Your browser does not support the HTML5 audio tag.
+                </audio><br>
+                <small><b>Audio Attributes:</b> Uses <code>controls</code>, <code>loop</code>, and fallback <code>&lt;source&gt;</code> files.</small>
+
+                <hr>
+
+                <p id="rules"><b><u>5. Key Events &amp; Participation Rules:</u></b></p>
+                <ul>
+                    <li><b>CodeSprint Hackathon:</b> Teams of 2&ndash;4 members; valid college ID required.</li>
+                    <li><b>RoboWars Challenge:</b> Maximum bot weight 8 kg; standard LiPo battery rules apply.</li>
+                    <li><b>WebCraft UI Sprint:</b> Pure HTML5 webpage design without external frameworks.</li>
+                    <li><b>Cultural Night:</b> Maximum stage performance limit of 8 minutes per team.</li>
+                </ul>
+
+                <hr>
+
+                <p><b><u>6. HTML5 Media Elements Used:</u></b></p>
+                <ul>
+                    <li><code>&lt;img&gt;</code> with <code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code>, and <code>border</code></li>
+                    <li><code>&lt;audio&gt;</code> with <code>controls</code>, <code>loop</code>, and <code>&lt;source&gt;</code></li>
+                    <li><code>&lt;video&gt;</code> with <code>controls</code>, <code>poster</code>, and <code>preload</code></li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- BOTTOM FULL-WIDTH TABLE: Event Schedule -->
+        <tr>
+            <td colspan="2">
+                <b id="schedule"><u>7. Three-Day Event Schedule &amp; Venues:</u></b>
+                <table width="100%" border="1" cellpadding="4" cellspacing="0">
+                    <tr>
+                        <th align="left">Day &amp; Date</th>
+                        <th align="left">Event Name</th>
+                        <th align="center">Timing</th>
+                        <th align="left">Campus Venue</th>
+                    </tr>
+                    <tr>
+                        <td><b>Day 1 (12 Dec)</b></td>
+                        <td>Inauguration &amp; CodeSprint 24-Hr Hackathon</td>
+                        <td align="center">10:00 AM</td>
+                        <td>Exploratorium &amp; Turing Block</td>
+                    </tr>
+                    <tr>
+                        <td><b>Day 2 (13 Dec)</b></td>
+                        <td>RoboWars, WebCraft UI &amp; Technical Paper Expo</td>
+                        <td align="center">11:00 AM</td>
+                        <td>Square One Arena &amp; Newton Hall</td>
+                    </tr>
+                    <tr>
+                        <td><b>Day 3 (14 Dec)</b></td>
+                        <td>Cultural Grand Finale, Star Night &amp; Prize Distribution</td>
+                        <td align="center">05:00 PM</td>
+                        <td>Main Open-Air Amphitheatre</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

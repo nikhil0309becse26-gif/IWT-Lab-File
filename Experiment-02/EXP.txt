@@ -1,0 +1,41 @@
+# Experiment 2
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments and hyperlinks.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox  
+
+### 1. HTML5 DOCUMENT STRUCTURE
+
+HTML5 (HyperText Markup Language 5) provides a skeleton for web pages:  
+- `<!DOCTYPE html>`: Informs the web browser that the document is written in HTML5.  
+- `<html>`: The root element wrapping the web page content.  
+- `<head>`: Contains metadata, document title and character encoding definitions.  
+- `<title>`: Sets the text displayed on the browser tab.  
+- `<body>`: Contains the structure and rendered elements on the screen.   
+
+## Procedure
+
+1. Opened Visual Studio Code (or Notepad) and created a new file named "profile.html".  
+2. Wrote the standard HTML5 skeleton (`<!DOCTYPE html>`, `<html>`, `<head>`, and `<body>`).  
+3. Structured profile details using `<h1>` for the name and `<h2>` for section headers.  
+4. Added text formatting tags including `<b>`, `<i>`, `<u>`, `<mark>`, and `<small>`.  
+5. Embedded code comments to explain sections without altering page output.  
+6. Inserted hyperlinks using the `<a>` tag with target URLs.  
+7. Saved the file and double-clicked "profile.html" to open and render it in Google Chrome.  
+
+## Result / Conclusion
+
+A basic personal profile webpage was successfully created using HTML5 standards.  
+The document structure, headings, paragraphs, text formatting styles (bold, italic,  
+underline, mark), source code comments, and hyperlinks were executed and verified  
+in the web browser.  

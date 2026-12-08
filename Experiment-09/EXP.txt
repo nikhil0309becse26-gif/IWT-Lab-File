@@ -1,0 +1,42 @@
+# Experiment 9
+
+**Name:** Nikhil  
+**Roll No:** 2610990309  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages using basic UI/UX principles to ensure an intuitive, consistent, and easy-to-navigate interface.
+
+## Tools Required
+
+- Operating System: Windows / Linux  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+### 1. THEORY & BASIC UI/UX PRINCIPLES
+
+UI/UX design focuses on making web interfaces user-friendly, structured, and easy  
+to operate. Key principles implemented using standard HTML include:  
+- Consistency: Standard layout with top header, navigation links, and clear sections.  
+- Visual Hierarchy: Logical progression from large titles (`<h1>`) to small labels.  
+- Navigability: Easy anchor jumps allowing quick access to portal functions.  
+- Feedback & Affordance: Clear, recognizable input controls and visible confirmation/  
+  feedback notices after user actions.  
+
+## Output Description & Ui/Ux Features
+
+1. Navigation Menu: Easy-to-use menu bar built with accessible anchor links for  
+   quick page navigation.  
+2. Organized Layout: Content organized cleanly into distinct sections with headings,  
+   horizontal dividers, and tables for profile details.  
+3. Interactive Form Controls: Dropdown lists, text areas, radio buttons, and action  
+   buttons provide an intuitive user input workflow.  
+4. Feedback Message: An on-screen status banner gives instant visual feedback to  
+   the user.  
+
+## Result
+
+A college student portal webpage with an organized navigation menu, structured  
+content sections, interactive forms, and feedback notices was successfully created  
+and verified using clean, standard HTML tags following basic UI/UX principles.  
